@@ -9,7 +9,7 @@ httpx>=0.25.0
 # Linting & Formatting
 black>=24.0.0
 flake8>=7.0.0
-isort>=5.13.0
+isort>=8.0.1
 
 # Security
 pip-audit>=2.6.0
